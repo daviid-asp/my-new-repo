@@ -1,0 +1,6 @@
+{
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "scm.providerCountBadge": "hidden",
+    "editor.defaultFoldingRangeProvider": "ms-python.autopep8"
+}
